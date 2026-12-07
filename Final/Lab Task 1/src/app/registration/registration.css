@@ -1,0 +1,16 @@
+.reg{max-width: 600px;margin: 40px auto;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+.reg h1{font-family: 'Courier New', Courier, monospace; font-size: 30px; font-weight: bold;}
+.reg h2,.reg h3{font-weight: bold;margin-top: 15px;}
+.reg button{border: 1px solid;padding: 5px;margin-right: 5px;cursor: pointer;}
+.reg nav{display: flex;gap: 20px;padding-bottom: 10px;border-bottom: 1px solid;margin-bottom: 15px;}
+.reg nav a,.reg .link{text-decoration: underline;}
+.reg .card{border: 1px solid;padding: 10px;margin-top: 10px;}
+.reg .card p{margin: 4px 0;}
+.reg .full{color: red;font-weight: bold;}
+.reg .free{color: green;}
+.reg .msg{border: 1px solid;padding: 8px;margin: 10px 0;font-weight: bold;}
+.reg .success{color: green;}
+.reg .error{color: red;}
+.reg .btn{display: inline-block;border: 1px solid;padding: 5px;margin-top: 10px;}
+.reg ol{list-style: decimal;padding-left: 20px;}
+.reg ul{list-style: disc;padding-left: 20px;}
